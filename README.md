@@ -1,3 +1,3 @@
-# Project Storage Analysis — website
+# iPhone Storage Saver — website
 Customer landing page. Live at GitHub Pages. Downloads are attached as a Release.
 Support: Telegram @Mkdir121

@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Project Storage Analysis — Free up your iPhone, safely</title>
+<html lang="en"><head><meta charset="utf-8"><title>iPhone Storage Saver — Free up your iPhone</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Analyse your iPhone's storage over USB. Find the biggest videos, browse the Hidden album, copy to Mac or PC, and reclaim space — your Apple password never leaves your computer.">
+<meta name="description" content="Analyse your iPhone's storage over USB. Find the biggest videos, copy to Mac or PC, and reclaim space — fast and safe.">
 <style>
 :root{--bg:#0a0c10;--surface:#111620;--surface2:#161c28;--line:#222a39;--fg:#eef2f8;--mut:#9aa3b5;--dim:#626b7e;
   --acc:#2b88ff;--acc2:#6d6bff;--ok:#2ecc71;--gold:#c9a6ff;--tg:#2aabee}
@@ -18,13 +18,12 @@ nav a.navlink{color:var(--mut);font-weight:600;font-size:14px}nav a.navlink:hove
 .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:11px;font-weight:700;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:0;cursor:pointer;font-size:15px}
 .btn.g{background:var(--surface2);border:1px solid var(--line);color:var(--fg)}
 .btn.tg{background:linear-gradient(135deg,#2aabee,#1f8fd0)}
-.hero{padding:76px 0 40px;text-align:center;background:radial-gradient(900px 460px at 50% -10%,#17224a 0%,transparent 70%)}
+.hero{padding:76px 0 46px;text-align:center;background:radial-gradient(900px 460px at 50% -10%,#17224a 0%,transparent 70%)}
 .logo{width:84px;height:84px;border-radius:22px;margin:auto;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;font-size:42px;box-shadow:0 22px 56px #2b88ff44}
 .hero h1{font-size:50px;margin:22px 0 10px;font-weight:850;line-height:1.1}
 .hero h1 .g{background:linear-gradient(135deg,#8fb6ff,#c3a6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p{font-size:19px;color:var(--mut);max-width:680px;margin:0 auto}
 .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-.trust{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:8px 15px;border-radius:99px;background:#0f2a1a;border:1px solid #1d4a30;color:#9ff0bd;font-size:14px;font-weight:600}
 section{padding:54px 0;border-top:1px solid var(--line)}
 .eyebrow{color:var(--acc);font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase;text-align:center}
 h2{font-size:33px;margin:10px 0 10px;text-align:center}
@@ -34,24 +33,20 @@ h2{font-size:33px;margin:10px 0 10px;text-align:center}
 .card .ic{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;font-size:24px;margin-bottom:14px;background:var(--surface2)}
 .card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--mut);font-size:15px}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
-.step{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;position:relative}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
 .step .n{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;font-weight:800;margin-bottom:12px}
 .step h3{margin:0 0 5px;font-size:16px}.step p{margin:0;color:var(--mut);font-size:14px}
 .download{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
 .dl{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;text-align:center}
 .dl .os{font-size:40px}.dl h3{margin:10px 0 4px;font-size:20px}.dl .req{color:var(--dim);font-size:13.5px;margin-bottom:16px}
-.prem{background:linear-gradient(180deg,#17122a,var(--surface));border:1px solid #3a2a63;border-radius:20px;padding:34px;text-align:center;margin-top:12px}
-.prem .star{font-size:40px}
 .faq .q{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:12px}
 .faq .q b{display:block;margin-bottom:5px}.faq .q p{margin:0;color:var(--mut);font-size:15px}
-.safe{display:flex;gap:16px;align-items:center;background:#0f2a1a;border:1px solid #1d4a30;border-radius:18px;padding:24px 26px;margin-top:20px}
-.safe .big{font-size:40px}
 footer{padding:44px 0 72px;text-align:center;color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
 @media(max-width:760px){.grid,.steps,.download{grid-template-columns:1fr}.hero h1{font-size:36px}nav .links{display:none}}
 </style></head><body>
 
 <nav><div class="wrap">
-  <div class="brand"><span class="l">📱</span> Project Storage Analysis</div>
+  <div class="brand"><span class="l">📱</span> iPhone Storage Saver</div>
   <span style="flex:1"></span>
   <span class="links"><a class="navlink" href="#features">Features</a> &nbsp; <a class="navlink" href="#how">How it works</a> &nbsp; <a class="navlink" href="#faq">FAQ</a></span>
   <a class="btn" href="#download">Download</a>
@@ -59,10 +54,9 @@ footer{padding:44px 0 72px;text-align:center;color:var(--dim);font-size:14px;bor
 
 <header class="hero"><div class="wrap">
   <div class="logo">📱</div>
-  <h1>Free up your iPhone,<br><span class="g">safely.</span></h1>
-  <p>See every big video, browse the Hidden album, and copy what matters to your Mac or PC over USB — then reclaim space. No cloud lock-in, no risk to your photos.</p>
+  <h1>Free up your iPhone,<br><span class="g">in minutes.</span></h1>
+  <p>See every big video, and copy what matters to your Mac or PC over USB — then reclaim space. No cloud lock-in, no risk to your photos.</p>
   <div class="cta"><a class="btn" href="#download">⬇️ Download free</a><a class="btn tg" href="https://t.me/Mkdir121" target="_blank" rel="noopener">💬 Get a key on Telegram</a></div>
-  <div class="trust">🔒 Your Apple ID password never leaves your computer</div>
 </div></header>
 
 <div class="wrap">
@@ -73,10 +67,10 @@ footer{padding:44px 0 72px;text-align:center;color:var(--dim);font-size:14px;bor
     <p class="lead">Connect your iPhone by USB and see exactly where your storage goes — then copy or clear it in a couple of clicks.</p>
     <div class="grid">
       <div class="card"><div class="ic" style="color:#8fb6ff">🎬</div><h3>Videos by size</h3><p>Every video, largest first — with duration, date, path and album. Copy to Mac/PC with live speed &amp; progress.</p></div>
-      <div class="card"><div class="ic" style="color:var(--gold)">🙈</div><h3>Hidden album ⭐</h3><p>Browse, preview and copy your Hidden photos &amp; videos (a Premium feature).</p></div>
       <div class="card"><div class="ic" style="color:#7ee6a6">📊</div><h3>Storage dashboard</h3><p>See space by type — Screenshots, Live, WhatsApp, Slo-mo — and by year &amp; month.</p></div>
       <div class="card"><div class="ic" style="color:#fcd34d">🔁</div><h3>Duplicate finder</h3><p>Spot duplicate photos/videos and select the extra copies in one click.</p></div>
       <div class="card"><div class="ic" style="color:#38bdf8">👁</div><h3>Preview before you copy</h3><p>Play videos (with seek) and view full-size photos straight from the phone.</p></div>
+      <div class="card"><div class="ic" style="color:#c9a6ff">📱</div><h3>App &amp; photo breakdown</h3><p>All photos largest-first, plus how much space each app is using.</p></div>
       <div class="card"><div class="ic" style="color:#ff8da1">🗑️</div><h3>Safe clean-up</h3><p>Remove items the proper way and get warned about anything not backed up yet. Copied files are never touched.</p></div>
     </div>
   </section>
@@ -95,7 +89,7 @@ footer{padding:44px 0 72px;text-align:center;color:var(--dim);font-size:14px;bor
   <section id="download">
     <div class="eyebrow">Download</div>
     <h2>Get the app</h2>
-    <p class="lead">Free to download — activate with a key. The Hidden album needs a separate ⭐ Premium key.</p>
+    <p class="lead">Free to download — activate with a key you get on Telegram.</p>
     <div class="download">
       <div class="dl"><div class="os"></div><h3>macOS</h3><div class="req">Apple Silicon (M1–M4) · macOS 15+</div><a class="btn" href="https://github.com/iphonestoragesupport-stack/project-storage-analysis/releases/latest/download/ProjectStorageAnalysis.dmg">⬇️ Download for Mac (.dmg)</a></div>
       <div class="dl"><div class="os">⊞</div><h3>Windows</h3><div class="req">Windows 10 / 11 · 64-bit</div><a class="btn" href="https://github.com/iphonestoragesupport-stack/project-storage-analysis/releases/latest/download/ProjectStorageAnalysis-Windows.zip">⬇️ Download for Windows (.zip)</a></div>
@@ -103,34 +97,12 @@ footer{padding:44px 0 72px;text-align:center;color:var(--dim);font-size:14px;bor
     <p style="text-align:center;color:var(--dim);font-size:13.5px;margin-top:16px">First launch on Mac: right-click the app → Open. On Windows: unzip, then run Start.bat. Windows also needs Apple’s free “Apple Devices” app from the Microsoft Store (iPhone USB driver).</p>
   </section>
 
-  <section>
-    <div class="prem">
-      <div class="star">⭐</div>
-      <h2 style="margin-top:6px">Premium — unlock the Hidden album</h2>
-      <p class="lead">A separate key that lets you browse, preview and copy your Hidden photos &amp; videos. Everything else works on the standard key.</p>
-      <div class="cta"><a class="btn tg" href="https://t.me/Mkdir121" target="_blank" rel="noopener">💬 Ask about Premium on Telegram</a></div>
-    </div>
-  </section>
-
-  <section id="privacy">
-    <div class="eyebrow">Privacy</div>
-    <h2>Your Apple ID stays yours</h2>
-    <div class="safe">
-      <div class="big">🔒</div>
-      <div>
-        <h3 style="margin:0 0 6px">We never see your password</h3>
-        <p style="margin:0;color:var(--mut)">If you use the iCloud feature, you sign in on your own computer — exactly like signing in to iCloud.com. Your Apple ID password is <b>never saved and never sent to our servers</b>. Only Apple’s own session stays on your machine, and it’s wiped the moment you sign out. Everything the app does runs locally over your USB cable.</p>
-      </div>
-    </div>
-  </section>
-
   <section id="faq" class="faq">
     <div class="eyebrow">FAQ</div>
     <h2>Questions</h2>
     <div class="q"><b>Does the app delete my photos?</b><p>No. It’s read &amp; copy by default. Any delete asks you to confirm first, and it warns you about items that aren’t backed up yet. Files you’ve copied are never touched.</p></div>
-    <div class="q"><b>Is my Apple ID / iCloud password safe?</b><p>Yes — it never leaves your computer and is never stored or sent to us. The iCloud sign-in happens directly between your Mac/PC and Apple.</p></div>
     <div class="q"><b>Why do I need a key?</b><p>The app is licensed per device. Copy your Device ID from the app and message us on Telegram to get your key — it works only on your machine.</p></div>
-    <div class="q"><b>Does it work without internet?</b><p>Scanning and copying work fully offline. Internet is only needed for the one-time licence check and for downloading iCloud-only items.</p></div>
+    <div class="q"><b>Does it work without internet?</b><p>Scanning and copying work fully offline. Internet is only needed for the one-time licence check.</p></div>
     <div class="q"><b>Which devices are supported?</b><p>iPhones on iOS 11 through iOS 26. Mac app needs Apple Silicon (macOS 15+); Windows 10/11 64-bit.</p></div>
   </section>
 
@@ -140,5 +112,5 @@ footer{padding:44px 0 72px;text-align:center;color:var(--dim);font-size:14px;bor
   </section>
 
 </div>
-<footer>Project Storage Analysis · Mac &amp; Windows · Support: <a href="https://t.me/Mkdir121" target="_blank" rel="noopener">Telegram @Mkdir121</a><br><span style="color:#4a5162">Your Apple ID password never leaves your computer.</span></footer>
+<footer>iPhone Storage Saver · Mac &amp; Windows · Support: <a href="https://t.me/Mkdir121" target="_blank" rel="noopener">Telegram @Mkdir121</a></footer>
 </body></html>
